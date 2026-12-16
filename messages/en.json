@@ -201,12 +201,12 @@
     {
       "company": "ArqSoft Consultores SAC",
       "role": "Programmer Analyst",
-      "period": "August 2025 — September 2026",
+      "period": "August 2025 — November 2026",
       "location": "Arequipa, Peru",
       "engagements": [
         {
           "client": "Scotiabank Peru",
-          "period": "Aug 2025 — Feb 2026",
+          "period": "Aug — Oct 2025",
           "role": "Backend Developer",
           "tech": ["Java 8/11/25", "Spring Boot", "AS/400", "DB2", "SQL Server", "Hexagonal", "DDD"],
           "bullets": [
@@ -216,7 +216,7 @@
         },
         {
           "client": "Cavali",
-          "period": "Feb — Jun 2026",
+          "period": "Nov 2025 — Jan 2026",
           "role": "Backend Developer",
           "tech": ["Java 11", "JavaScript", "IBM App Connect", "SQL", "ESQL"],
           "bullets": [
@@ -226,12 +226,25 @@
         },
         {
           "client": "Nuam",
-          "period": "Jun — Sep 2026",
+          "period": "Feb — May 2026",
           "role": "Backend Developer",
           "tech": ["Java 14", "Spring Boot", "Kafka", "Redis", "JMS", "ActiveMQ Artemis"],
           "bullets": [
             "Built microservices in Java 14 and Spring Boot, integrating Apache Kafka, ActiveMQ Artemis and JMS for high-volume asynchronous messaging.",
             "Implemented Redis-based deduplication and resilience patterns (retry, DLQ) handling ~150k daily messages."
+          ]
+        },
+        {
+          "client": "Niubiz",
+          "period": "Jun — Nov 2026",
+          "role": "Backend Developer",
+          "tech": ["Java", "Spring Boot", "PostgreSQL", "SQL", "Functions and stored procedures", "Jira", "Payment systems", "Credentials", "Data encryption", "AWS", "CloudWatch", "EKS", "S3", "EventBridge"],
+          "bullets": [
+            "Developed backend services with Java and Spring Boot, working with PostgreSQL.",
+            "Managed Jira tickets to handle and track requests and incidents.",
+            "Wrote SQL queries and updated tables, functions and stored procedures in PostgreSQL.",
+            "Monitored payment processes and worked with credentials and data encryption.",
+            "Worked with AWS services: CloudWatch, EKS, S3 and EventBridge."
           ]
         }
       ]
@@ -267,6 +280,7 @@
         "Pandas",
         "NumPy",
         "Scikit-learn",
+        "PostgreSQL",
         "SQL Server",
         "IBM DB2",
         "MySQL",
@@ -302,6 +316,8 @@
         "AWS",
         "EKS",
         "CloudWatch",
+        "S3",
+        "EventBridge",
         "EC2",
         "ECS",
         "GCP (Cloud Run, Functions, Pub/Sub)",

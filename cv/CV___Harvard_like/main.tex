@@ -1,0 +1,269 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage[spanish]{babel}
+\usepackage[left=1.5cm,top=1.35cm,right=1.5cm,bottom=1.35cm]{geometry}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{0563C1}
+\usepackage[colorlinks=true,linkcolor=linkblue,urlcolor=linkblue,citecolor=linkblue]{hyperref}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=1.25em,noitemsep,topsep=2pt,partopsep=0pt,parsep=0pt}
+\pagestyle{plain}
+\hypersetup{
+    pdftitle={CV de León Felipe Davis Coropuna},
+    pdfauthor={León Felipe Davis Coropuna},
+    pdfsubject={Backend, integración de sistemas e inteligencia artificial aplicada}
+}
+
+% Adaptación de la plantilla Harvard-like de Aline R. Antunes.
+\newcommand{\cvsection}[1]{%
+    \par\addvspace{7pt}\needspace{7\baselineskip}%
+    {\centering\textbf{#1}\par}\vspace{2pt}}
+\newcommand{\client}[1]{%
+    \par\addvspace{3pt}\needspace{4\baselineskip}\textbf{#1}\par}
+
+
+
+\begin{document}
+
+
+\begin{center}
+    {\Large\textbf{León Felipe Davis Coropuna}}\\[3pt]
+    Desarrollador backend \textbullet\ Java/Spring Boot \textbullet\ IA aplicada\\[-2pt]
+    \hrulefill\\[3pt]
+    Arequipa, Perú \textbullet\ +51 930 747 730 \textbullet\
+    \href{mailto:leonfelipe201611@gmail.com}{leonfelipe201611@gmail.com}\\
+    \href{https://github.com/LeonDavisCoropuna}{GitHub: LeonDavisCoropuna}
+    \textbullet\
+    \href{https://www.linkedin.com/in/leondavis007}{LinkedIn: leondavis007}
+    \textbullet\
+    \href{https://my-portfolio-two-kappa-95.vercel.app/es}{Portafolio web}
+\end{center}
+
+\cvsection{Perfil profesional}
+
+Desarrollador backend especializado en microservicios, arquitecturas distribuidas e inteligencia artificial aplicada.
+
+Trabajo con Java/Spring Boot, microservicios, Kafka, Redis y LLMs.
+
+Soy bachiller en Ciencia de la Computación por la Universidad Nacional de San Agustín y desarrollador backend con experiencia construyendo microservicios, arquitecturas distribuidas y pipelines de datos a gran escala.
+
+Mi trabajo actual se centra en Java y Spring Boot sobre arquitectura hexagonal, procesando del orden de millones de registros y cientos de miles de mensajes diarios con Kafka, Redis y bases relacionales.
+
+Paralelamente investigo y aplico inteligencia artificial --- desde LLMs para NL$\rightarrow$SQL sobre datos abiertos, hasta sistemas de visión por computadora distribuidos sobre GCP.
+
+\cvsection{Educación}
+
+\textbf{Universidad Nacional de San Agustín} \hfill Arequipa, Perú\\
+
+Bachiller en Ciencia de la Computación \hfill Marzo 2021 --- Diciembre 2025
+
+\begin{itemize}
+    \item Seleccionado para asistir al CLEI 2024 (Bahía Blanca, Argentina).
+    \item Seleccionado para asistir al SBSeg 2025 (Foz do Iguaçu, Brasil).
+\end{itemize}
+
+\cvsection{Experiencia profesional}
+
+\textbf{ArqSoft Consultores SAC} \hfill Arequipa, Perú\\
+
+\textbf{Analista Programador} \hfill Agosto 2025 --- Noviembre 2026
+
+Asignaciones como consultor de ArqSoft a los siguientes clientes:
+
+\client{Scotiabank Perú}
+
+Desarrollador Backend \hfill Ago --- Oct 2025
+
+\textbf{Tecnologías:} Java 8/11/25, Spring Boot, AS/400, DB2, SQL Server, Hexagonal, DDD.
+
+\begin{itemize}
+    \item Desarrollé microservicios con Java 8/11/25 y Spring Boot, aplicando arquitectura hexagonal y DDD para procesos de migración masiva de datos y ETLs sobre AS/400.
+    \item Modelé y optimicé esquemas en DB2 y SQL Server, con despliegues y soporte en ambientes Linux mediante SSH corporativo.
+\end{itemize}
+
+\client{Cavali}
+
+Desarrollador Backend \hfill Nov 2025 --- Ene 2026
+
+\textbf{Tecnologías:} Java 11, JavaScript, IBM App Connect, SQL, ESQL.
+
+\begin{itemize}
+    \item Implementé integraciones entre sistemas con Java 11 y JavaScript usando IBM App Connect, SQL y ESQL para flujos corporativos de compensación y liquidación de valores.
+    \item Diseñé mecanismos de autenticación corporativa sobre plataformas IBM para procesos sensibles del negocio.
+\end{itemize}
+
+\client{Nuam}
+
+Desarrollador Backend \hfill Feb --- May 2026
+
+\textbf{Tecnologías:} Java 14, Spring Boot, Kafka, Redis, JMS, ActiveMQ Artemis.
+
+\begin{itemize}
+    \item Construí microservicios en Java 14 y Spring Boot, integrando Apache Kafka, ActiveMQ Artemis y JMS para mensajería asíncrona de alto volumen.
+    \item Implementé deduplicación con Redis y patrones de resiliencia (retry, DLQ) sobre aproximadamente 150 mil mensajes diarios.
+\end{itemize}
+
+\client{Niubiz}
+
+Desarrollador Backend \hfill Jun --- Nov 2026
+
+\textbf{Tecnologías y áreas:} Java, Spring Boot, PostgreSQL, SQL, funciones y procedimientos almacenados, Jira, medios de pago, credenciales, cifrado de datos, AWS, CloudWatch, EKS, S3, EventBridge.
+
+\begin{itemize}
+    \item Desarrollé servicios backend con Java y Spring Boot trabajando con PostgreSQL.
+    \item Gestioné tickets en Jira para la atención y el seguimiento de requerimientos e incidencias.
+    \item Realicé consultas SQL y actualizaciones de tablas, funciones y procedimientos almacenados en PostgreSQL.
+    \item Monitoreé procesos de medios de pago y trabajé con credenciales y cifrado de datos.
+    \item Trabajé con servicios de AWS: CloudWatch, EKS, S3 y EventBridge.
+\end{itemize}
+
+\cvsection{Publicaciones científicas}
+
+\client{X-ITFormer: Balanced Fusion and Multilevel Auditing for Multimodal Time-Series QA}
+
+\textbf{Autor principal} \textbullet{} Research Article \textbullet{} 2026
+
+International Journal of Advanced Computer Science and Applications (IJACSA)
+
+\href{https://doi.org/10.14569/IJACSA.2026.0171099}{DOI: 10.14569/IJACSA.2026.0171099}
+
+Framework multimodal para preguntas y respuestas sobre series de tiempo que construye sobre ITFormer usando un SLM congelado de 0.5B parámetros. Introduce Balanced Fusion, una normalización pre-atencional ligera con solo 1,794 parámetros entrenables, y un X-Module para auditoría multinivel.
+
+\begin{itemize}
+    \item Balanced Fusion: normalización pre-atencional con 1,794 parámetros entrenables adicionales, reduciendo el error cuadrático medio contrafactual un 26.3\% y las iteraciones de optimización un 38.0\% (Wilcoxon, p $\leq$ 0.001, N = 1000 muestras ECG-QA).
+    \item Auditoría multinivel: atribución por atención (nivel 1), recuperación de casos k-vecinos (nivel 2) y generación contrafactual (nivel 3), con mapas de atención estables bajo ruido gaussiano (similitud coseno 0.9998).
+    \item Eficiencia: una pasada hacia adelante usa 2.19 GB de VRAM (B = 1), con costo de SFT menor a USD 0.01 y 0.0824 kg CO$_2$eq emitido en ECG-QA.
+    \item Publicación en IJACSA Vol. 17, No. 10 (2026) bajo licencia CC BY 4.0.
+\end{itemize}
+
+\textbf{Palabras clave:} Time-series QA, Multimodal learning, Explainable AI, Small language models, Counterfactual explanations, Green AI.
+
+\href{https://thesai.org/Publications/ViewPaper?Volume=17&Issue=10&Code=IJACSA&SerialNo=99}{Publicación} \textbullet{} \href{https://doi.org/10.14569/IJACSA.2026.0171099}{DOI} \textbullet{} \href{https://thesai.org/Downloads/Volume17No10/Paper_99-X_ITFormer_Balanced_Fusion_and_Multilevel_Auditing.pdf}{PDF}
+
+\client{CRIMQA: A Natural Language Question Answering System for Exploring Urban Crime Perceptions and Patterns through Interactive Maps}
+
+\textbf{Autor principal} \textbullet{} Conference paper \textbullet{} 2025
+
+2025 44th International Conference of the Chilean Computer Science Society (SCCC 2025)
+
+\href{https://doi.org/10.1109/SCCC67219.2025.11420807}{DOI: 10.1109/SCCC67219.2025.11420807}
+
+Sistema que permite consultar datos de criminalidad urbana en lenguaje natural y generar visualizaciones geográficas interactivas. Integra registros oficiales con publicaciones de redes sociales mediante LLMs, ofreciendo análisis espacial multinivel y explicaciones transparentes.
+
+\begin{itemize}
+    \item Diseño e implementación de un pipeline NL$\rightarrow$SQL sobre datos de criminalidad urbana con fuentes fragmentadas.
+    \item Integración de LLMs con registros oficiales y publicaciones en redes sociales para insights contextualizados y actualizados.
+    \item Soporte para exploración guiada y análisis espacial multinivel sobre visualizaciones geográficas interactivas.
+    \item Explicaciones transparentes que fortalecen la toma de decisiones basada en evidencia.
+    \item Presentado en Valparaíso, Chile, 28--30 de octubre de 2025.
+\end{itemize}
+
+\textbf{Palabras clave:} LLMs, Python, TypeScript, NLP, Geo, Visual analytics.
+
+\href{https://ieeexplore.ieee.org/document/11420807}{Publicación} \textbullet{} \href{https://doi.org/10.1109/SCCC67219.2025.11420807}{DOI}
+
+\cvsection{Proyectos}
+
+\client{Face Detection Fog/Cloud}
+
+IA \& Cloud \hfill Diciembre 2025
+
+\textit{Proyecto destacado}
+
+Sistema distribuido de detección facial sobre arquitectura Fog/Cloud desplegado en Google Cloud Platform, con modelos de visión por computadora servidos desde el edge hasta la nube.
+
+\begin{itemize}
+    \item Detección facial con YOLOv8 y verificación de vivacidad con MiniFASNetV2.
+    \item Orquestación de microservicios en Cloud Run, Cloud Functions y Pub/Sub.
+    \item Infraestructura como código con Pulumi para entornos reproducibles.
+    \item Procesamiento distribuido entre nodos Fog y Cloud para baja latencia.
+\end{itemize}
+
+\textbf{Tecnologías:} Python, YOLOv8, MiniFASNetV2, OpenCV, PyTorch, GCP, Cloud Run, Pub/Sub, Pulumi, Docker.
+
+\href{https://github.com/LeonDavisCoropuna/face-detection-fog-iac}{Repositorio}
+
+\client{Clone de Google Classroom}
+
+Full Stack \hfill Enero 2025
+
+Réplica funcional de Google Classroom con autenticación mediante Google OAuth y almacenamiento de materiales en Google Drive, sobre una arquitectura MVC en TypeScript.
+
+\begin{itemize}
+    \item Inicio de sesión con Google y manejo de sesiones persistentes.
+    \item Almacenamiento de archivos en Google Drive para materiales de clase.
+    \item ORM con Prisma sobre MySQL para modelado y consultas optimizadas.
+    \item Arquitectura MVC separando responsabilidades frontend/backend.
+\end{itemize}
+
+\textbf{Tecnologías:} TypeScript, Node.js, Prisma, MySQL, Google OAuth, Drive API.
+
+\href{https://github.com/LeonDavisCoropuna/Classroom-clone}{Repositorio}
+
+\client{Chat en tiempo real}
+
+Full Stack \hfill Enero 2024
+
+Aplicación de mensajería en tiempo real con stack MERN tipado, contenerizada con Docker, proxy inverso con Nginx y desplegada en AWS EC2.
+
+\begin{itemize}
+    \item Stack MERN + TypeScript para tipado end-to-end.
+    \item Docker Compose para entorno de desarrollo y producción consistente.
+    \item Nginx como reverse proxy: cacheo, seguridad y balanceo.
+    \item Despliegue en AWS EC2 con alta disponibilidad.
+\end{itemize}
+
+\textbf{Tecnologías:} MongoDB, Express, React, Node.js, TypeScript, Docker, Nginx, AWS EC2.
+
+\href{https://github.com/LeonDavisCoropuna/chat-mern-ts}{Repositorio} \textbullet{} \href{https://www.youtube.com/channel/UCspceWnNM4JUOZZCWbOkALg}{YouTube}
+
+\client{Enrollment Management System}
+
+Backend \hfill Enero 2024
+
+Microservicio para la gestión de cursos implementado con Domain-Driven Design en .NET, organizado en capas (Application, Domain, Infrastructure, Web.API).
+
+\begin{itemize}
+    \item Arquitectura DDD en capas: Application, Domain, Infrastructure, Web.API.
+    \item Operaciones CRUD, integración con base de datos y exposición de API REST.
+    \item Pruebas de API con Postman y Swagger.
+    \item Pruebas de rendimiento con Apache JMeter y seguridad con OWASP ZAP.
+\end{itemize}
+
+\textbf{Tecnologías:} .NET, C\#, DDD, REST, SQL Server, Postman, JMeter, OWASP ZAP.
+
+\href{https://github.com/ShinjiMC/Enrollment-Management-System-UNSA}{Repositorio}
+
+\cvsection{Competencias técnicas}
+
+\textbf{Backend:} Java (5 años), Spring Boot (3 años), .NET (2 años), C\# (2 años), Node.js, Express, DDD, Hexagonal.
+
+\textbf{Frontend:} React (3 años), Next.js (2 años), TypeScript (3 años), Tailwind CSS.
+
+\textbf{Datos:} Python (2 años), Pandas (2 años), NumPy (2 años), Scikit-learn, PostgreSQL, SQL Server (1 año), IBM DB2, MySQL, MongoDB, Prisma.
+
+\textbf{Mensajería \& Cache:} Apache Kafka (2 años), ActiveMQ Artemis, JMS, Redis.
+
+\textbf{IA / ML:} PyTorch (2 años), TensorFlow (2 años), Redes neuronales, OpenCV, YOLOv8, MiniFASNetV2, LLMs, NLP.
+
+\textbf{Cloud \& DevOps:} AWS (3 años), EKS (2 años), CloudWatch (2 años), S3, EventBridge, EC2, ECS, GCP (Cloud Run, Functions, Pub/Sub), Docker (3 años), Nginx, Pulumi, Linux.
+
+\cvsection{Certificaciones}
+
+\begin{itemize}
+
+    \item \href{https://www.credly.com/badges/39642c6a-125f-4b12-8818-5e76d9c547d5/public_url}{AWS Academy Graduate -- Cloud Architecting} --- AWS Academy.
+
+    \item \href{https://www.credly.com/badges/fe098c46-fe6d-4045-a48a-63199776a393/public_url}{AWS Academy Graduate -- Cloud Foundations} --- AWS Academy.
+
+\end{itemize}
+
+\end{document}

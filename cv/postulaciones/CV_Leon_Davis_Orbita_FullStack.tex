@@ -1,0 +1,164 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage[spanish]{babel}
+\usepackage[left=1.5cm,top=1.35cm,right=1.5cm,bottom=1.35cm]{geometry}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{xcolor}
+\definecolor{linkblue}{HTML}{0563C1}
+\usepackage[colorlinks=true,linkcolor=linkblue,urlcolor=linkblue,citecolor=linkblue]{hyperref}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=1.25em,noitemsep,topsep=2pt,partopsep=0pt,parsep=0pt}
+\pagestyle{plain}
+\hypersetup{
+    pdftitle={CV de León Felipe Davis Coropuna},
+    pdfauthor={León Felipe Davis Coropuna},
+    pdfsubject={Backend, integración de sistemas e inteligencia artificial aplicada}
+}
+
+% Adaptación de la plantilla Harvard-like de Aline R. Antunes.
+\newcommand{\cvsection}[1]{%
+    \par\addvspace{7pt}\needspace{7\baselineskip}%
+    {\centering\textbf{#1}\par}\vspace{2pt}}
+\newcommand{\client}[1]{%
+    \par\addvspace{3pt}\needspace{4\baselineskip}\textbf{#1}\par}
+
+
+
+
+
+\begin{document}
+
+\begin{center}
+    {\Large\textbf{León Felipe Davis Coropuna}}\\[3pt]
+    Desarrollador Full-Stack \textbullet\ TypeScript/Node.js \textbullet\ Redis y AWS\\[-2pt]
+    \hrulefill\\[3pt]
+    Arequipa, Perú \textbullet\ +51 930 747 730 \textbullet\
+    \href{mailto:leonfelipe201611@gmail.com}{leonfelipe201611@gmail.com}\\
+    \href{https://github.com/LeonDavisCoropuna}{GitHub: LeonDavisCoropuna}
+    \textbullet\
+    \href{https://www.linkedin.com/in/leondavis007}{LinkedIn: leondavis007}
+    \textbullet\
+    \href{https://my-portfolio-two-kappa-95.vercel.app/es}{Portafolio web}
+\end{center}
+
+\cvsection{Perfil profesional}
+
+Bachiller en Ciencia de la Computación, residente en Arequipa, Perú. Desarrollo proyectos full-stack con TypeScript, Node.js, Express y React, con autenticación, persistencia y despliegue en AWS. Mi experiencia profesional en ArqSoft comprende servicios backend para clientes financieros, PostgreSQL y AWS en Niubiz, además de Redis y mensajería asíncrona en Nuam. Aporto experiencia transferible en desarrollo de interfaces y APIs, integración de sistemas y procesamiento de datos.
+
+\cvsection{Proyectos personales y académicos}
+
+Aplicaciones full-stack con TypeScript y Node.js; experiencia de proyectos diferenciada de las asignaciones profesionales en ArqSoft.
+
+\client{Chat en tiempo real}
+
+Full Stack \hfill Enero 2024\\\href{https://github.com/LeonDavisCoropuna/chat-mern-ts}{Repositorio}
+
+\begin{itemize}
+\item Construí una aplicación de mensajería en tiempo real con MongoDB, Express, React, Node.js y TypeScript para tipado de extremo a extremo.
+\item Configuré Docker Compose para desarrollo y producción, Nginx como proxy inverso y despliegue en AWS EC2.
+\end{itemize}
+
+\client{Clone de Google Classroom}
+
+Full Stack \hfill Enero 2025\\\href{https://github.com/LeonDavisCoropuna/Classroom-clone}{Repositorio}
+
+\begin{itemize}
+\item Implementé autenticación con Google OAuth, sesiones persistentes y almacenamiento de materiales en Google Drive.
+\item Modelé datos con Prisma sobre MySQL y organicé el sistema con arquitectura MVC en TypeScript y Node.js.
+\end{itemize}
+
+\cvsection{Competencias relevantes}
+
+\textbf{Full-stack:} TypeScript, JavaScript, Node.js, Express, React, Next.js y Tailwind CSS.
+
+\textbf{Datos:} PostgreSQL en Niubiz; SQL Server y DB2 en ArqSoft; MySQL/Prisma en Classroom y MongoDB en Chat.
+
+\textbf{Asincronía:} Redis, Kafka, JMS y ActiveMQ Artemis en experiencia profesional.
+
+\textbf{Cloud y entrega:} AWS CloudWatch, EKS, S3 y EventBridge en Niubiz; EC2, Docker Compose y Nginx en Chat; Postman/Swagger en proyectos.
+
+\textbf{IA para desarrollo:} Uso de OpenCode en la evolución del portafolio y generación de CVs, con revisión de cambios y comprobaciones de TypeScript, ESLint y build.
+
+\newpage
+
+\cvsection{Experiencia profesional}
+
+\textbf{ArqSoft Consultores SAC} \hfill Arequipa, Perú\\\textbf{Analista Programador} \hfill Agosto 2025 --- Noviembre 2026
+
+Desarrollo backend como consultor asignado a clientes del sector financiero.
+
+\client{Scotiabank Perú --- Desarrollador Backend}
+
+Ago --- Oct 2025
+
+\begin{itemize}
+\item Desarrollé microservicios con Java 8/11/25 y Spring Boot, aplicando arquitectura hexagonal y DDD para procesos de migración masiva de datos y ETLs sobre AS/400.
+\item Modelé y optimicé esquemas en DB2 y SQL Server, con despliegues y soporte en ambientes Linux mediante SSH corporativo.
+\end{itemize}
+
+\client{Cavali --- Desarrollador Backend}
+
+Nov 2025 --- Ene 2026
+
+\begin{itemize}
+\item Implementé integraciones entre sistemas con Java 11 y JavaScript usando IBM App Connect, SQL y ESQL para flujos corporativos de compensación y liquidación de valores.
+\item Diseñé mecanismos de autenticación corporativa sobre plataformas IBM para procesos sensibles del negocio.
+\end{itemize}
+
+\client{Nuam --- Desarrollador Backend}
+
+Feb --- May 2026
+
+\begin{itemize}
+\item Construí microservicios en Java 14 y Spring Boot, integrando Apache Kafka, ActiveMQ Artemis y JMS para mensajería asíncrona de alto volumen.
+\item Implementé deduplicación con Redis y patrones de resiliencia (retry, DLQ) sobre aproximadamente 150 mil mensajes diarios.
+\end{itemize}
+
+\client{Niubiz --- Desarrollador Backend}
+
+Jun --- Nov 2026
+
+\begin{itemize}
+\item Desarrollé servicios backend con Java y Spring Boot trabajando con PostgreSQL.
+\item Gestioné tickets en Jira para la atención y el seguimiento de requerimientos e incidencias.
+\item Realicé consultas SQL y actualizaciones de tablas, funciones y procedimientos almacenados en PostgreSQL.
+\item Monitoreé procesos de medios de pago y trabajé con credenciales y cifrado de datos.
+\item Trabajé con servicios de AWS: CloudWatch, EKS, S3 y EventBridge.
+\end{itemize}
+
+\cvsection{Educación}
+
+\textbf{Universidad Nacional de San Agustín} \hfill Arequipa, Perú\\Bachiller en Ciencia de la Computación \hfill Marzo 2021 --- Diciembre 2025
+
+Seleccionado para asistir al CLEI 2024 (Argentina) y SBSeg 2025 (Brasil).
+
+\cvsection{Certificaciones}
+\begin{itemize}
+\item \href{https://www.credly.com/badges/39642c6a-125f-4b12-8818-5e76d9c547d5/public_url}{AWS Academy Graduate -- Cloud Architecting} --- AWS Academy.
+\item \href{https://www.credly.com/badges/fe098c46-fe6d-4045-a48a-63199776a393/public_url}{AWS Academy Graduate -- Cloud Foundations} --- AWS Academy.
+\end{itemize}
+
+\cvsection{Publicaciones}
+
+Autor principal de ambas publicaciones:
+
+\begin{itemize}
+\item X-ITFormer: Balanced Fusion and Multilevel Auditing for Multimodal Time-Series QA. Research Article, IJACSA, vol. 17, n.º 10 (2026).
+\end{itemize}
+
+\href{https://doi.org/10.14569/IJACSA.2026.0171099}{DOI: 10.14569/IJACSA.2026.0171099}
+
+\begin{itemize}
+\item CRIMQA: A Natural Language Question Answering System for Exploring Urban Crime Perceptions and Patterns through Interactive Maps. Conference paper, SCCC 2025; publicado en IEEE Xplore.
+\end{itemize}
+
+\href{https://doi.org/10.1109/SCCC67219.2025.11420807}{DOI: 10.1109/SCCC67219.2025.11420807}
+
+\end{document}
